@@ -17,6 +17,7 @@ validated in a pooled Gravendeel + Kamoun + Weller Affymetrix cohort.
   - Batch mode: upload a CSV of samples and score them all at once, with a CSV export of results.
   - Shows the discovery cohort's own score distribution and the pooled validation cohort's
     Kaplan–Meier survival curves inline, so the tool's evidence is inspectable, not just a number.
+  - Link: https://idhmutant-tumorgrade.netlify.app/
   - **Research tool only — not validated for clinical decision-making.**
 
 - **[`SESSION_SUMMARY.md`](./SESSION_SUMMARY.md)** — full methodology writeup: the Cox
